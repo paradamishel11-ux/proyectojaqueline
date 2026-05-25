@@ -1,0 +1,171 @@
+body{
+	background-color: violet;
+}
+header{
+	border: 3px, solid, black;
+	height: 50px;
+	width: 100%;
+	background-color: lightcyan;
+	text-align: center;
+	font-family: arial;
+	font-size: 3em;
+	border-radius: 5px;
+	margin-top: 20px;
+	margin-bottom: 20px;
+	padding-top: 15px;
+	color: violet;
+}
+nav{
+	border: 3px, solid, black;
+	height: 50px;
+	width: 100%
+	font-size:1.5em;
+	font-family: arial;
+	text-align: center;
+	background-color: lightpink;
+	padding-top: 12px;
+	margin-bottom: 20px;
+}main{
+    min-height: calc(100vh - 100px);
+    width: 100%;
+    display: flex;
+
+}
+section{
+	border: 3px, solid, black;
+	min-height: 100%;
+	width: 75%;
+	background-color: pink;
+}
+aside{
+	border: 3px, solid, black;
+	min-height: 100%;
+	width: 23%;
+	background-color: aquamarine;
+	margin-left: 2%;
+
+}
+footer{
+	border: 3px, solid, black;
+	height: 100px;
+	width: 100%;
+	background-color: aquamarine;
+	margin-top: 20px;
+}
+.tema{
+    text-align: center;
+    background-color: lightblue;
+    padding: 15px;
+    color: blue;
+}
+
+.mision{
+    background-color: lightgreen;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.vision{
+    background-color: lightcyan;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.AM{
+    background-color: lightskyblue;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 10px;
+}
+.valores{
+    background-color: violet;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 10px;
+}
+.S{
+    background-color: lightgreen;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.Metas{
+    background-color: lightcyan;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.Intereses{
+    background-color: lightskyblue;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 10px;
+}
+.asp{
+    background-color: violet;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 10px;
+}
+.cp{
+    background-color: lightsalmon;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 10px;
+}
+*{
+	margin: 0px;
+	padding: 0px;
+}
+ul, ol{
+	list-style: none;
+}
+.nav{
+	width: 500px;
+	margin: auto;
+}
+.nav > li{
+	float: left;
+}
+.nav li a{
+	background-color: mediumaquamarine;
+	color: black;
+	text-decoration: none;
+	padding: 10px 12px;
+	display: block;
+}
+.nav li a:hover{
+	background-color: lavender;
+}
+.nav li ul{
+	display: none;
+	position: absolute;
+	min-width: 140px;
+}
+.nav li:hover > ul{
+	display: block;
+}
+.nav li ul li{
+	position: relative;
+}
+.nav li ul li ul{
+	right: -140px;
+	top: 0px;
+}
+nav{
+	background-color: mediumaquamarine;
+	height: 39px;
+}
+img{
+    transition: 0.5s;
+    border-radius: 15px;
+}
+
+img:hover{
+    transform: scale(1.1) rotate(2deg);
+    box-shadow: 0px 0px 20px black;
+}
